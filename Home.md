@@ -18,4 +18,6 @@ DLLIB allows to convert databases between different systems, for instance: MS SQ
 ![file gernation](http://i.stack.imgur.com/gQgR6.png)DLLIB allows to generate object model file class in Java. It reads metadata from DMMS to generate automatically classes corresponding each table. 
 
 ### 4.Generating SQL Commands : Insert, Update
+Put an object parameter => get insert, update sql to run in DBMS. 
+
  
