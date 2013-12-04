@@ -1,6 +1,7 @@
 ### **Welcome to the DLLIB wiki!**
 
 1. Mapping Tables to Objects
+![mapping](http://service-architecture.static-barryandassociates.com/images/object-relational-mapping/mapping-tables-to-objects.jpg)
 
 Mapping relational data types into object types. In most cases this is straightforward mapping.
 Mapping relational table definitions to object classes. The table definitions map directly except for foreign keys. Those are replaced by relationships.
