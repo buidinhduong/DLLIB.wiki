@@ -1,6 +1,6 @@
-### **Welcome to the DLLIB wiki!**
+# Welcome to the DLLIB wiki!
 
-1. Mapping Tables to Objects
+### 1. Mapping Tables to Objects
 ![mapping](http://service-architecture.static-barryandassociates.com/images/object-relational-mapping/mapping-tables-to-objects.jpg)
 
 Mapping relational data types into object types. In most cases this is straightforward mapping.
@@ -9,4 +9,7 @@ Mapping inheritance based on a table or multiple tables. There may be type codes
 Mapping tuple retrieval, keys and relational joins to relationships for object navigation. Object navigation replaces successive searches based on keys. 
 Mapping "intersection tables" to object relationships. An example of an intersection table is the "Size Color" table used in the examples. This table exists because the relational model does not support many-to-many relationships. The relationship between "Size" and "Color Swatch" is a many-to-many relationship because a given size can have many color swatches and a color swatch can apply to many sizes.
 
-
+### 2. Converting Database to Database 
+DLLIB allows to convert databases between different systems, for instance: MS SQL Server <=> MySQL and its functions can be extended for other systems.
+3. Class Model Generation
+DLLIB allows to generate object model file class in Java. It reads metadata from DMMS to generate automatically classes corresponding each table.  
