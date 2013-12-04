@@ -15,4 +15,7 @@ Mapping "intersection tables" to object relationships. An example of an intersec
 DLLIB allows to convert databases between different systems, for instance: MS SQL Server <=> MySQL and its functions can be extended for other systems.
 
 ### 3.Generating Model Class
-![file gernation](http://i.stack.imgur.com/gQgR6.png)DLLIB allows to generate object model file class in Java. It reads metadata from DMMS to generate automatically classes corresponding each table.  
+![file gernation](http://i.stack.imgur.com/gQgR6.png)DLLIB allows to generate object model file class in Java. It reads metadata from DMMS to generate automatically classes corresponding each table. 
+
+### 4.Generating SQL Commands : Insert, Update
+ 
